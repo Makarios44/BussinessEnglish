@@ -1,0 +1,165 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#5e5e5e;
+color:white;
+}
+
+/* HEADER */
+
+.header{
+height:220px;
+background:linear-gradient(135deg,#111,#2b2b2b);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.header h1{
+font-size:48px;
+color:#ff7a1a;
+font-weight:600;
+letter-spacing:2px;
+}
+
+.header p{
+letter-spacing:4px;
+margin-top:10px;
+font-size:14px;
+opacity:.9;
+}
+
+/* CONTACT SECTION */
+
+.contact-container{
+max-width:1000px;
+margin:auto;
+padding:60px 20px;
+}
+
+.contact-title{
+text-align:center;
+font-size:34px;
+margin-bottom:40px;
+}
+
+/* INFO */
+
+.contact-info{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+margin-bottom:50px;
+gap:30px;
+}
+
+.info-box{
+flex:1;
+min-width:200px;
+text-align:center;
+}
+
+.info-box i{
+font-size:24px;
+margin-bottom:10px;
+color:#25c0d4;
+}
+
+.info-box h4{
+margin-bottom:5px;
+font-weight:600;
+}
+
+/* FORM */
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.form-row{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+input,textarea{
+flex:1;
+padding:14px;
+border:none;
+outline:none;
+background:#0f0f0f;
+color:white;
+border-radius:4px;
+font-size:14px;
+}
+
+textarea{
+min-height:140px;
+resize:vertical;
+}
+
+/* BUTTON */
+
+.send-area{
+display:flex;
+justify-content:flex-end;
+}
+
+button{
+background:#25c0d4;
+border:none;
+padding:14px 60px;
+font-size:16px;
+border-radius:4px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1ea8ba;
+transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.header h1{
+font-size:36px;
+}
+
+.contact-info{
+flex-direction:column;
+}
+
+.form-row{
+flex-direction:column;
+}
+
+.send-area{
+justify-content:center;
+}
+
+}
+.info-box img{
+width:28px;
+height:28px;
+object-fit:contain;
+margin:0 6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.info-box img:hover{
+transform:scale(1.15);
+}
